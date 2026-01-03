@@ -1,0 +1,4 @@
+//localStorage :- A web storage object that allows you to store key-value pairs in a web browser with no expiration date.
+// It provides a way to store data on the client side, which can be accessed across different pages and sessions.
+// or
+//localstorage:- appke brower ke ander data store krnw ka aik tareeqa hai jisme key-value pairs store kiye jate hai aur ye data brower band hone ke bad bhi raheta hai.
